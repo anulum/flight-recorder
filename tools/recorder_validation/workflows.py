@@ -17,7 +17,7 @@ from recorder_validation.inputs import read_file, read_json
 from recorder_validation.report import Finding, Refusal, Report
 from recorder_validation.yaml_input import read_yaml
 
-POLICY_SHA256 = "b02886903702f77d2fd8c3228b83e7d4b8f58c6c4e0bb3eb50f677027b5c9b9f"
+POLICY_SHA256 = "6e1f935e0dc10738a11864cf7bcce255317e26eed059296a40b4a7e087b4fa3a"
 
 
 def _mapping(value: object) -> dict[str, object]:
