@@ -1,5 +1,5 @@
 {
-  "title": "FLIGHT-RECORDER",
+  "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Flight Recorder",
   "upload_type": "software",
   "description": "Local repository validation tooling and architecture for bounded event recording. No recording runtime, device qualification or release is declared.",
   "creators": [
