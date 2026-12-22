@@ -17,7 +17,7 @@ from recorder_validation.inputs import read_file, read_json
 from recorder_validation.report import Finding, Refusal, Report
 from recorder_validation.yaml_input import read_yaml
 
-POLICY_SHA256 = "a6e62ef4a709515967e2270598bb0d92fbb8ea173973fcb99502d767bb832176"
+POLICY_SHA256 = "8938a2f2de95867d33b14ef5fe6f25fc2df3fbb3988f1ec7cc02523250416eba"
 UPLOAD_PAGES = "actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf"
 DEPLOY_PAGES = "actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346"
 #: The one job that publishes, exactly as reviewed: after the required gate, for a push to main only.
