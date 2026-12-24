@@ -17,7 +17,7 @@ from recorder_validation.inputs import read_file, read_json
 from recorder_validation.report import Finding, Refusal, Report
 
 # Reviewed independently of the descriptor. Policy updates require code review.
-SCHEMA_SHA256 = "2419be3f091c0d1c161266e63e1ea625bf5a1cc1f504c597fd80762837a2574e"
+SCHEMA_SHA256 = "d41db78a692dfc410ffe9c82477b5083d44466c0ed4bc5d36701bd2cacee3bff"
 SCHEMA_PATH = "schemas/repository-domain.schema.json"
 METADATA_PATH = "repository-domain.json"
 
