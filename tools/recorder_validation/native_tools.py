@@ -16,7 +16,7 @@ from typing import cast
 from recorder_validation.inputs import read_file, read_json
 from recorder_validation.report import Finding, Refusal
 
-MAKEFILE_SHA256 = "c123099151ea31f07b8b7c52bbeecfabf0912c6b410345f44b2754f14eea0b6f"
+MAKEFILE_SHA256 = "0c9e73522ec6ef8bf07f6292c3576a8bcaed2a3ec0fcd58b0a57965264f5e131"
 PROVENANCE_SHA256 = "c99f0160a7db7aa607f4d9bafb2a801c4e3d30b04a4054f77c093018f8b26aa7"
 
 
